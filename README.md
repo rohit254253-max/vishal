@@ -1,1 +1,0 @@
-Starter project. Expand with more pages, gallery, forms and SEO.
